@@ -1,0 +1,35 @@
+# Configuration files
+worm_config.json
+*.json
+!requirements.txt
+
+# Log files
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Worm files
+worm.bat
+worm.ps1
+infected.txt
+

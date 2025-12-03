@@ -1,0 +1,12 @@
+# Core dependencies
+scapy>=2.4.5
+paramiko>=2.9.0
+
+# Windows-specific (optional - only needed on Windows)
+# pywin32>=305
+# WMI>=1.5.1
+
+# Note: Windows-specific libraries are only required for Windows lateral movement
+# Install them separately on Windows if needed:
+# pip install pywin32 WMI
+
